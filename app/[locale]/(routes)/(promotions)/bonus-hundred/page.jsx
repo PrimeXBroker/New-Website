@@ -15,8 +15,8 @@ export async function generateMetadata({ params }) {
       : "https://primexcapital.s3.eu-north-1.amazonaws.com/website/100%25-bonus/hero-en.webp";
 
   return {
-    title: t("bonusPage.metaData.title"),
-    description: t("bonusPage.metaData.description"),
+    title: t("bonusHundred.metaData.title"),
+    description: t("bonusHundred.metaData.description"),
     alternates: {
       canonical: url,
       languages: {
@@ -33,14 +33,14 @@ export async function generateMetadata({ params }) {
       type: "website",
       locale: locale,
       url: url,
-      title: t("bonusPage.metaData.title"),
-      description: t("bonusPage.metaData.description"),
+      title: t("bonusHundred.metaData.title"),
+      description: t("bonusHundred.metaData.description"),
       images: [
         {
           url: imageUrl,
           width: 1200,
           height: 630,
-          alt: t("bonusPage.metaData.title"),
+          alt: t("bonusHundred.metaData.title"),
         },
       ],
     },
