@@ -7,7 +7,7 @@ export async function generateMetadata({ params }) {
   const messages = (await import(`../../../../../messages/${locale}.json`))
     .default;
   const t = createTranslator({ locale, messages });
-  const url = `https://www.primexcapital.com/${locale}/bonus-hundred`;
+  const url = `https://www.primexcapital.com/${locale}/100-bonus-account`;
 
   const imageUrl =
     locale === "ar"
@@ -20,13 +20,13 @@ export async function generateMetadata({ params }) {
     alternates: {
       canonical: url,
       languages: {
-        en: "https://www.primexcapital.com/en/bonus-hundred",
-        ar: "https://www.primexcapital.com/ar/bonus-hundred",
-        ku: "https://www.primexcapital.com/ku/bonus-hundred",
-        es: "https://www.primexcapital.com/es/bonus-hundred",
-        ps: "https://www.primexcapital.com/ps/bonus-hundred",
-        pt: "https://www.primexcapital.com/pt/bonus-hundred",
-        fa: "https://www.primexcapital.com/fa/bonus-hundred",
+        en: "https://www.primexcapital.com/en/100-bonus-account",
+        ar: "https://www.primexcapital.com/ar/100-bonus-account",
+        ku: "https://www.primexcapital.com/ku/100-bonus-account",
+        es: "https://www.primexcapital.com/es/100-bonus-account",
+        ps: "https://www.primexcapital.com/ps/100-bonus-account",
+        pt: "https://www.primexcapital.com/pt/100-bonus-account",
+        fa: "https://www.primexcapital.com/fa/100-bonus-account",
       },
     },
     openGraph: {

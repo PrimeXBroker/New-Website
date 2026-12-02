@@ -71,7 +71,7 @@ const Hero = () => {
                   width="100"
                   height="100"
                   alt="Bonus Hero"
-                  className="w-full sm:w-[75%] h-auto"
+                  className="w-full sm:w-[80%] h-auto"
                 />
               </div>
             </div>

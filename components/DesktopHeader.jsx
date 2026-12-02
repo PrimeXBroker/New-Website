@@ -518,6 +518,28 @@ const DesktopHeader = ({ locale }) => {
                             </li>
                             <li>
                               <LocaleLink
+                                href="/100-bonus-account"
+                                onClick={() => {
+                                  closeDropdown();
+                                  setActiveSubDropdown(null);
+                                }}
+                                className="block px-3 py-2 text-tm dark:text-tm-dark hover:text-nb dark:hover:text-nb-dark text-[.8em] hover:bg-pcp dark:hover:bg-pcp-dark rounded-[6px]"
+                              >
+                                <span className="flex items-center gap-2">
+                                  {t("hundredPercentDepositBonus")}
+                                  <Image
+                                    unoptimized={true}
+                                    width="20"
+                                    height="20"
+                                    src="https://primexcapital.s3.eu-north-1.amazonaws.com/website/homepage/Hot.webp"
+                                    alt="Hot"
+                                    className="h-4 w-auto object-contain"
+                                  />
+                                </span>
+                              </LocaleLink>
+                            </li>
+                            <li>
+                              <LocaleLink
                                 href="/bonus"
                                 onClick={() => {
                                   closeDropdown();

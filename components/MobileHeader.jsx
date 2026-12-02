@@ -1022,6 +1022,25 @@ const MobileHeader = ({ locale }) => {
                       </li>
                       <li>
                         <LocaleLink
+                          href="/100-bonus-account"
+                          onClick={toggleDrawer}
+                          className="block text-tm dark:text-tm-dark text-base pt-[16px]"
+                        >
+                          <span className="flex items-center gap-2">
+                            {nav("hundredPercentDepositBonus")}
+                            <Image
+                              unoptimized={true}
+                              width="20"
+                              height="20"
+                              src="https://primexcapital.s3.eu-north-1.amazonaws.com/website/homepage/Hot.webp"
+                              alt="Hot"
+                              className="h-4 w-auto object-contain"
+                            />
+                          </span>
+                        </LocaleLink>
+                      </li>
+                      <li>
+                        <LocaleLink
                           href="/bonus"
                           onClick={toggleDrawer}
                           className="block text-tm dark:text-tm-dark text-base pt-[16px]"
