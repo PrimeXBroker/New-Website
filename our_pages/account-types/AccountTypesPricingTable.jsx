@@ -46,7 +46,7 @@ const AccountTypesPricingTable = () => {
         <div className="text-center text-ts dark:text-ts-dark bg-p dark:bg-p-dark px-5 py-6">
           <span className="block font-semibold">
             <span className="relative inline-block">
-              <span className="pointer-events-none absolute -left-12 -top-10 z-10 inline-flex h-[54px] w-[54px] items-center justify-center select-none">
+              <span className="pointer-events-none absolute -start-12 -top-10 z-10 inline-flex h-[54px] w-[54px] items-center justify-center select-none">
                 <svg
                   viewBox="0 0 100 100"
                   className="h-full w-full text-[#e91e43] stroke-[#1f242d]"
@@ -67,7 +67,7 @@ const AccountTypesPricingTable = () => {
         <div className="text-center text-ts dark:text-ts-dark bg-p dark:bg-p-dark px-5 py-6">
           <span className="block font-semibold">
             <span className="relative inline-block">
-              <span className="pointer-events-none absolute -left-12 -top-10 z-10 inline-flex h-[54px] w-[54px] items-center justify-center select-none">
+              <span className="pointer-events-none absolute -start-12 -top-10 z-10 inline-flex h-[54px] w-[54px] items-center justify-center select-none">
                 <svg
                   viewBox="0 0 100 100"
                   className="h-full w-full text-[#e91e43] stroke-[#1f242d]"
