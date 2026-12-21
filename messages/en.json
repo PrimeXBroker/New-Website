@@ -408,6 +408,7 @@
       },
       "acc3": {
         "title": "Narrow Account",
+        "deposit-offer": "$500",
         "minimumDeposit": " $1000",
         "description": "This account is tailored for scalpers, featuring the lowest spread to maximize profits from short-term market movements.",
         "features": [
@@ -440,6 +441,7 @@
       },
       "acc4": {
         "title": "Raw Account",
+        "deposit-offer": "$2,500",
         "minimumDeposit": " $5000",
         "description": "The Raw Account is designed for professional traders, offering a 'raw spread' for an unmatched trading experience.",
         "features": [

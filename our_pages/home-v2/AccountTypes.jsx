@@ -47,6 +47,7 @@ const AccountTypes = () => {
         "https://primexcapital.s3.eu-north-1.amazonaws.com/website/home-v2/account-types/dark/Narrow+account+large+icon.png",
       iconLight:
         "https://primexcapital.s3.eu-north-1.amazonaws.com/website/home-v2/account-types/light/Narrow+account+large+icon.png",
+      depositOffer: t("acc3.deposit-offer"),
       minimumDeposit: t("acc3.minimumDeposit"),
       description: t("acc3.description"),
       features: t.raw("acc3.features"),
@@ -58,6 +59,7 @@ const AccountTypes = () => {
         "https://primexcapital.s3.eu-north-1.amazonaws.com/website/home-v2/account-types/dark/Raw+Account+large+icon.png",
       iconLight:
         "https://primexcapital.s3.eu-north-1.amazonaws.com/website/home-v2/account-types/light/Raw+Account+large+icon.png",
+      depositOffer: t("acc4.deposit-offer"),
       minimumDeposit: t("acc4.minimumDeposit"),
       description: t("acc4.description"),
       features: t.raw("acc4.features"),
@@ -238,8 +240,24 @@ const AccountTypes = () => {
                     <p
                       className={`text-sm text-tm dark:text-tm-dark font-medium ${isActive ? "text-sm sm:text-base" : "text-sm sm:text-base xl:text-sm"}`}
                     >
-                      {t("deposit")}
-                      {account.minimumDeposit}
+                      {account.depositOffer ? (
+                        <span className="relative inline-flex flex-wrap items-center justify-center gap-x-2">
+                          <span>
+                            {t("deposit")}
+                            <span className="relative line-through">
+                              {account.minimumDeposit}
+                            </span>
+                          </span>
+                          <span className="font-semibold">
+                            {account.depositOffer}
+                          </span>
+                        </span>
+                      ) : (
+                        <>
+                          {t("deposit")}
+                          {account.minimumDeposit}
+                        </>
+                      )}
                     </p>
                     <CustomYellowButton
                       title={t("btnText")}

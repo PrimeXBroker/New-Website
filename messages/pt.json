@@ -366,6 +366,7 @@
       },
       "acc3": {
         "title": "Conta Narrow",
+        "deposit-offer": "$500",
         "minimumDeposit": " $1000",
         "description": "Esta conta é sob medida para scalpers, apresentando o spread mais baixo para maximizar os lucros em movimentos de mercado de curto prazo.",
         "features": [
@@ -398,6 +399,7 @@
       },
       "acc4": {
         "title": "Conta Raw",
+        "deposit-offer": "$2,500",
         "minimumDeposit": " $5000",
         "description": "A Conta Raw foi desenvolvida para traders profissionais, oferecendo um 'spread bruto' para uma experiência de trading incomparável.",
         "features": [
