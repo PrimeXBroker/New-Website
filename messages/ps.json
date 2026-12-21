@@ -1824,6 +1824,7 @@
     },
     "accountsTable": {
       "specifications": "مواصفات",
+      "offer": "وړاندیز",
       "minimumDeposit": "حد اقل زیرمه",
       "spread": "سپریډ",
       "commissions": "کمیشنونه",
@@ -1883,7 +1884,7 @@
       "raw": {
         "title": "خام",
         "deposit": "$5000",
-        "deposit-offer": "$1500",
+        "deposit-offer": "$2,500",
         "spread": "له 0.1 پپس څخه",
         "commissions": "$6 هر 1 لټ",
         "leverage": "1:200",

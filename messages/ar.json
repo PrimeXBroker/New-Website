@@ -1780,6 +1780,7 @@
     },
     "accountsTable": {
       "specifications": "المواصفات",
+      "offer": "عرض",
       "minimumDeposit": "الحد الأدنى للإيداع",
       "spread": "سبريد",
       "commissions": "العمولات",
@@ -1819,7 +1820,7 @@
       "narrow": {
         "title": "نارو",
         "deposit": "$1000",
-        "deposit-offer": "500$",
+        "deposit-offer": "$500",
         "spread": "من 0.6 نقطة",
         "commissions": "0$",
         "leverage": "1:500",
@@ -1839,7 +1840,7 @@
       "raw": {
         "title": "رو (السبريد الخام)",
         "deposit": "$5000",
-        "deposit-offer": "1500$",
+        "deposit-offer": "$2,500",
         "spread": "من 0.1 نقطة",
         "commissions": "6$ لكل 1 لوت",
         "leverage": "1:200",

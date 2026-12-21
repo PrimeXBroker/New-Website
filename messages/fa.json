@@ -1829,6 +1829,7 @@
     },
     "accountsTable": {
       "specifications": "مشخصات",
+      "offer": "پیشنهاد",
       "minimumDeposit": "حداقل سپرده",
       "spread": "اسپرد",
       "commissions": "کمیسیون‌ها",
@@ -1868,7 +1869,7 @@
       "narrow": {
         "title": "نارو",
         "deposit": "1000 دلار",
-        "deposit-offer": "500 دلار",
+        "deposit-offer": "$500",
         "spread": "از 0.6 پیپ",
         "commissions": "0 دلار",
         "leverage": "1:500",
@@ -1888,7 +1889,7 @@
       "raw": {
         "title": "راو",
         "deposit": "5000 دلار",
-        "deposit-offer": "1500 دلار",
+        "deposit-offer": "$2,500",
         "spread": "از 0.1 پیپ",
         "commissions": "6 دلار به ازای 1 لات",
         "leverage": "1:200",

@@ -1852,6 +1852,7 @@
     },
     "accountsTable": {
       "specifications": "تایبەتمەندییەکان",
+      "offer": "ئۆفەر",
       "minimumDeposit": "کەمترین پارەدانان",
       "spread": "جیاوازی نرخ (سپرێد)",
       "commissions": "هەقدەستەکان",
@@ -1911,7 +1912,7 @@
       "raw": {
         "title": "ڕاو",
         "deposit": "$5000",
-        "deposit-offer": "$1500",
+        "deposit-offer": "$2,500",
         "spread": "لە 0.1 خاڵەوە",
         "commissions": "$6 بۆ 1 لۆت",
         "leverage": "1:200",

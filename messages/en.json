@@ -1851,6 +1851,7 @@
     },
     "accountsTable": {
       "specifications": "Specifications",
+      "offer": "OFFER",
       "minimumDeposit": "Minimum Deposit",
       "spread": "Spread",
       "commissions": "Commissions",
@@ -1910,7 +1911,7 @@
       "raw": {
         "title": "Raw",
         "deposit": "$5000",
-        "deposit-offer": "$1500",
+        "deposit-offer": "$2,500",
         "spread": "From 0.1 pips",
         "commissions": "$6 per 1 Lot",
         "leverage": "1:200",
