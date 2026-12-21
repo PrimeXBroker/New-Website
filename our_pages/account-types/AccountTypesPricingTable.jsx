@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { getRegisterUrl } from "@/utilities/getRegisterUrl";
 import CustomYellowButton from "@/components/common/CustomYellowButton";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 
 const AccountTypesPricingTable = () => {
   const router = useRouter();
@@ -44,46 +45,34 @@ const AccountTypesPricingTable = () => {
           {t("standard.deposit")}
         </div>
         <div className="text-center text-ts dark:text-ts-dark bg-p dark:bg-p-dark px-5 py-6">
-          <span className="block font-semibold">
-            <span className="relative inline-block">
-              <span className="pointer-events-none absolute -start-12 -top-10 z-10 inline-flex h-[54px] w-[54px] items-center justify-center select-none">
-                <svg
-                  viewBox="0 0 100 100"
-                  className="h-full w-full text-[#e91e43] stroke-[#1f242d]"
-                >
-                  <path
-                    fill="currentColor"
-                    strokeWidth="4.5"
-                    strokeLinejoin="round"
-                    d="M50 4 L61 15 L76 11 L80 26 L95 31 L90 46 L98 59 L86 69 L88 84 L73 86 L66 98 L50 91 L34 98 L27 86 L12 84 L14 69 L2 59 L10 46 L5 31 L20 26 L24 11 L39 15 Z"
-                  />
-                </svg>
-              </span>
-              {t("narrow.deposit-offer")}
+          <span className="relative inline-flex flex-col items-center">
+            <span className="pointer-events-none absolute -start-11 top-1/2 z-10 inline-flex h-[40px] w-[40px] -translate-y-1/2 items-center justify-center select-none">
+              <Image
+                src="https://primexcapital.s3.eu-north-1.amazonaws.com/website/homepage/Hot.webp"
+                alt={t("offer")}
+                width={40}
+                height={40}
+                className="h-full w-full object-contain drop-shadow-[0_2px_4px_rgba(233,30,67,0.3)]"
+              />
             </span>
+            <span className="block font-semibold">{t("narrow.deposit-offer")}</span>
+            <span className="relative line-through">{t("narrow.deposit")}</span>
           </span>
-          <span className="relative line-through">{t("narrow.deposit")}</span>
         </div>
         <div className="text-center text-ts dark:text-ts-dark bg-p dark:bg-p-dark px-5 py-6">
-          <span className="block font-semibold">
-            <span className="relative inline-block">
-              <span className="pointer-events-none absolute -start-12 -top-10 z-10 inline-flex h-[54px] w-[54px] items-center justify-center select-none">
-                <svg
-                  viewBox="0 0 100 100"
-                  className="h-full w-full text-[#e91e43] stroke-[#1f242d]"
-                >
-                  <path
-                    fill="currentColor"
-                    strokeWidth="4.5"
-                    strokeLinejoin="round"
-                    d="M50 4 L61 15 L76 11 L80 26 L95 31 L90 46 L98 59 L86 69 L88 84 L73 86 L66 98 L50 91 L34 98 L27 86 L12 84 L14 69 L2 59 L10 46 L5 31 L20 26 L24 11 L39 15 Z"
-                  />
-                </svg>
-              </span>
-              {t("raw.deposit-offer")}
+          <span className="relative inline-flex flex-col items-center">
+            <span className="pointer-events-none absolute -start-11 top-1/2 z-10 inline-flex h-[40px] w-[40px] -translate-y-1/2 items-center justify-center select-none">
+              <Image
+                src="https://primexcapital.s3.eu-north-1.amazonaws.com/website/homepage/Hot.webp"
+                alt={t("offer")}
+                width={40}
+                height={40}
+                className="h-full w-full object-contain drop-shadow-[0_2px_4px_rgba(233,30,67,0.3)]"
+              />
             </span>
+            <span className="block font-semibold">{t("raw.deposit-offer")}</span>
+            <span className="relative line-through">{t("raw.deposit")}</span>
           </span>
-          <span className="relative line-through">{t("raw.deposit")}</span>
         </div>
 
         {/* Second Row - Dark Gray Background */}
