@@ -153,9 +153,6 @@ const AccountTypesPricingTableMobile = () => {
                         d="M50 4 L61 15 L76 11 L80 26 L95 31 L90 46 L98 59 L86 69 L88 84 L73 86 L66 98 L50 91 L34 98 L27 86 L12 84 L14 69 L2 59 L10 46 L5 31 L20 26 L24 11 L39 15 Z"
                       />
                     </svg>
-                    <span className="absolute inset-0 flex items-center justify-center text-[10px] font-extrabold leading-none tracking-tight text-white">
-                      {t("offer")}
-                    </span>
                   </span>
                   {tabContent[activeTab].depositOffer}
                 </span>
